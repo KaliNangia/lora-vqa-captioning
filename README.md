@@ -53,7 +53,10 @@ Using a parameter-efficient domain-adaptation methodology inspired by **GeoChat 
 ---
 
 ## 📁 Repository Structure
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KaliNangia/lora-vqa-captioning/blob/main/learn_training.ipynb)
+
 ```
+├── learn_training.ipynb           # Single-cell configurable training notebook (Run on Colab/Kaggle)
 ├── 01_evaluation.ipynb            # Multi-experiment benchmark evaluation across 16 runs
 ├── 02_training.ipynb              # LoRA fine-tuning pipeline on 30,000 multi-spectral images
 ├── 03_testing.ipynb               # In-field VQA inference, case studies & robustness testing
